@@ -1,9 +1,9 @@
-# Package name
+# Implements for Thought
 <pre>
-  pip install package-name
+  pip install implements-for-thought
 </pre>
 Then:
 ```Python
   # Python
-  import package_name
+  import implements_for_thought
 ```
